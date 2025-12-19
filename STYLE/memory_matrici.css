@@ -1,0 +1,42 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    background-color: whitesmoke;
+}
+
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 5px;
+}
+.carta {
+    width: 150px;
+    height: 150px;
+    background-color: grey; 
+    color: grey; 
+    font-size: 30px;
+    border: 2px solid #555;
+    cursor: pointer; 
+    border-radius: 8px;
+}
+.scoperta {
+    background-color: white; 
+    color: black; 
+    cursor: default;
+}
+.verde {
+    background-color: lightgreen; 
+    color: black; 
+    border-color: green;
+    cursor: default;
+}
+.carta img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    border-radius: 8px; 
+    display: block;
+}
